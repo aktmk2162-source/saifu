@@ -1,0 +1,25 @@
+// ゲームの定数（設計書 第5・11節）。すべて架空の設定です。
+export const TURNS = 12;
+export const TURN_SECONDS = 7;
+export const JUDGE_LAG = 2;           // 審査は何ターン先の政策金利か（設計書12節 案1で2）
+export const COST = 3300;            // 原価（万円）
+export const HOLD_RATE = 0.012;      // 1ターンの保有費率
+export const HOLD_COST = COST * HOLD_RATE; // 39.6万円/ターン
+export const DEALER_RATE = 0.85;     // 未売却時の業者買取
+export const INCOME_MEDIAN = 600;    // 年収の中央値（万円）
+export const INCOME_SIGMA = 0.4;     // 対数正規のσ
+export const FIXED_SHARE = 0.25;     // 固定金利の買主の割合
+export const BAND = 0.12;            // 年収帯 ±12%
+export const BURDEN = 0.20;          // 年収に対する返済負担率
+export const YEARS = 35;
+export const MONTHS = YEARS * 12;    // 420
+export const POLICY_START = 1.25;    // 政策金利の初期値（%）
+export const POLICY_BASE = 1.25;     // 変動・固定の基準となる政策金利
+export const POLICY_FLOOR = 0.5;     // 政策金利の下限（%）
+export const POLICY_NOISE = 0.15;    // ばらつきの標準偏差（pt）
+export const VARIABLE_BASE = 0.85;   // 変動＝0.85＋(政策金利−1.25)
+export const FIXED_BASE = 3.46;      // 固定＝3.46＋0.5×(政策金利−1.25)
+export const FIXED_BETA = 0.5;
+export const PRICE_MIN = 2000;
+export const PRICE_MAX = 6000;
+export const PRICE_STEP = 50;
